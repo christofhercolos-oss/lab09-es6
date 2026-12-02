@@ -1,5 +1,7 @@
 // Tarea ES6 completada
 
+//Implementación de modulos y funciones de ES6
+
 export const promedio = (...notas) => {
     const suma = notas.reduce(
         (acumulado, nota) => acumulado + nota,
