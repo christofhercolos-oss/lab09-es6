@@ -1,3 +1,5 @@
+// Tarea ES6 completada
+
 export const promedio = (...notas) => {
     const suma = notas.reduce(
         (acumulado, nota) => acumulado + nota,
